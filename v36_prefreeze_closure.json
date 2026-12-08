@@ -1,0 +1,12 @@
+{
+ "g0_passed": true,
+ "g0": {
+  "n_rows": 900,
+  "seeds_ok": true,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "max_rel_deviation": 0.0
+ },
+ "runtime_s": 467.6,
+ "note": "Closure mode: seeds 50-99, published v3.5 quantities only (full tag, lambda_pos, two-stage at eps* = 0.99, 0.95, 0.90). No v3.6 quantity (eps* = 0.98, 0.97, lost-signal location) was computed, and no seed 100-149 was touched."
+}

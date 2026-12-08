@@ -1,0 +1,56 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+PASS  in_band: centre, edge and just outside
+PASS  scan1w == published scan (trial 0): limit, threshold, S, B
+PASS  scan1w selection weight equals S (trial 0)
+PASS  scan1w == published scan (trial 1): limit, threshold, S, B
+PASS  scan1w selection weight equals S (trial 1)
+PASS  scan1w == published scan (trial 2): limit, threshold, S, B
+PASS  scan1w selection weight equals S (trial 2)
+PASS  scan1w == published scan (trial 3): limit, threshold, S, B
+PASS  scan1w selection weight equals S (trial 3)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 0)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 1)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 2)
+PASS  bound UL_2s <= UL_full/(1-ell) (trial 3)
+PASS  G0 passes on the published v3.5 rows themselves (900 rows)
+PASS  G0 fails on a 1e-8 relative change of one value
+PASS  G0 fails on a changed threshold
+PASS  G0 fails with a missing seed
+PASS  G1 passes on a consistent input
+PASS  G1 fails when eps1 < eps*
+PASS  G1 fails when f_fit is not ordered
+PASS  G1 fails when the bound is violated
+PASS  G1 fails when scan1w deviates
+PASS  G1 fails when ell is outside [0, 1]
+PASS  G1 accepts eps1 exactly equal to eps*
+PASS  G2 passes with 2/50 at the ceiling
+PASS  G2 fails with 3/50 at the ceiling
+PASS  all predictions confirmed on a passing input
+PASS  verdict SUPPORTED when C1-C4 confirmed
+PASS  tie on the C1 margin is REFUTED
+PASS  tie on the C2 margin is REFUTED
+PASS  tie on the C3 margin is REFUTED
+PASS  tie on the C4 margin is REFUTED
+PASS  tie on the S1 margin is REFUTED
+PASS  tie on the S2 margin is REFUTED
+PASS  tie on the S4 margin is REFUTED
+PASS  tie on the S5 margin is REFUTED
+PASS  tie on the D2 margin is REFUTED
+PASS  tie on the D1 margin is REFUTED
+PASS  S3 refuted when rho(0.97) equals rho(0.98)
+PASS  S3 refuted when rho(0.97) equals rho(0.95)
+PASS  C1 refuted alone -> PARTIAL
+PASS  C2 and C4 refuted (cost proxy) -> PARTIAL
+PASS  C1 and C3 refuted -> NOT SUPPORTED
+PASS  S4 refuted does not change a SUPPORTED verdict
+PASS  non-finite Core input -> INDETERMINATE
+PASS  no lost signal (pooled share undefined) -> S5 NOT EVALUABLE, verdict unchanged
+PASS  gate failure -> NOT EVALUATED
+PASS  ceiling failure -> INDETERMINATE
+PASS  means are rounded to 10 decimals before comparison
+
+49/49 logic tests passed
